@@ -19,7 +19,7 @@ Private chats, groups and channels for Windows and Mac. The only way into a conv
 | System | File | Status |
 |---|---|---|
 | Windows 10 and 11, 64-bit | [Quietline-1.0-Windows.zip](downloads/Quietline-1.0-Windows.zip) | Tested in a Windows emulator, not yet on a real PC |
-| macOS 11 or later, Apple and Intel | [Quietline-1.0-Mac.zip](downloads/Quietline-1.0-Mac.zip) | First test version, not yet opened on a Mac |
+| macOS 11 or later, Apple and Intel | [Quietline-1.0.1-Mac.zip](downloads/Quietline-1.0.1-Mac.zip) | Test version. If you have 1.0.0, replace it with this one. |
 
 To check a download, compare it with [SHA256SUMS.txt](downloads/SHA256SUMS.txt).
 

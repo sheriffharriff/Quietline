@@ -1,2 +1,2 @@
-f88234e65b654d593a4067a8fcd66f6b6a9097d2388309d312a62866714420af  Quietline-1.0-Mac.zip
 ecbdb7a7482c827c5fbf70fa4c79821317bfbd107983ad7e2caf34aed30eab5c  Quietline-1.0-Windows.zip
+f8142a0bcbf818a1af0a9061d9f6461419e3ae50db80f58c8ddc19f5e7fe6786  Quietline-1.0.1-Mac.zip

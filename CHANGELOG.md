@@ -1,5 +1,11 @@
 # Changes
 
+## 1.0.1 for Mac, 23 December 2026
+
+- Fixed: Quietline could not connect on Macs with an Apple chip, and said "Tor stopped. It ended with signal: 9 (SIGKILL)".
+
+To update, quit Quietline, replace the app in Applications, and allow it once more. Your passphrase and chats are kept.
+
 ## 1.0.0, 23 December 2026
 
 The first version, for Windows and Mac.
